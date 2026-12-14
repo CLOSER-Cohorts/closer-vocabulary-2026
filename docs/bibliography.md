@@ -11,7 +11,7 @@
 
 <sup>4</sup>European Language Social Science Thesaurus (ELSST) / Vocabulary skills. March 2026.
 
-<sup>5</sup>American Psychological Association (APA) / parenting. March 2026.
+<sup>5</sup>European Language Social Science Thesaurus (ELSST) / Parenting. December 2026.
 
 <sup>6</sup>National Health Service (NHS) / Child development and Growing up / Milestones. March 2026.
 
